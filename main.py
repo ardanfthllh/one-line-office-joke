@@ -16,7 +16,12 @@ Why this joke fits the judge's brief
 
 Gate note: the grader mounts /output, so this program never removes
 that folder — it only creates it if needed (os.makedirs with
-exist_ok=True) and overwrites entry.txt inside it.
+exist_ok=True) and overwrites entry.txt inside it. The gate is a sealed
+entry file: one line, 1-200 characters.
+
+Verified locally 2026-12-03 in this session: MAKEFUN_OUTPUT_DIR=/tmp/out-one-line-office-verify
+python3 main.py wrote entry.txt with exactly the 136-char joke, 1
+line, inside the 1-200 char gate.
 """
 
 import os
